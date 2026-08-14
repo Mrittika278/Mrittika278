@@ -293,10 +293,8 @@ A Python package implementing Binary Tree data structures, published on PyPI —
 
 <table width="100%">
 <tr><th align="left">Role</th><th align="left">Organization</th></tr>
-<tr><td>Agentic AI Intern</td><td>Innomatics Research Labs</td></tr>
+<tr><td>DataScience Intern</td><td>Benchmark solutions</td></tr>
 <tr><td>Microsoft Azure AI Intern</td><td>Microsoft Elevate</td></tr>
-<tr><td>MERN Stack Development Intern</td><td>IIT Ropar</td></tr>
-<tr><td>Machine Learning / AI Intern</td><td>Tamilian Skills</td></tr>
 <tr><td>AI Intern</td><td>CodeAlpha</td></tr>
 </table>
 
